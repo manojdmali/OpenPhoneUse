@@ -281,16 +281,3 @@ You can also add a [benchmark task](CONTRIBUTING.md#add-a-benchmark-task) or a t
 
 [MIT](LICENSE). OpenPhoneUse is an independent project and is not affiliated with or endorsed by OpenAI, Anthropic, xAI, Google or Samsung. Use it with your own accounts and at your own risk.
 
-## Citation
-
-If you use OpenPhoneUse in research or a product, please cite it ([CITATION.cff](CITATION.cff)):
-
-```bibtex
-@software{openphoneuse,
-  author = {joungminsung},
-  title  = {OpenPhoneUse: an open-source phone-use AI agent that runs on the Android phone itself},
-  url    = {https://github.com/joungminsung/OpenPhoneUse},
-  year   = {2026},
-  license = {MIT}
-}
-```
